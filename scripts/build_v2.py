@@ -136,8 +136,8 @@ cards = [
      "Talent marketplace with bidding, auth, and analytics.", ["Angular", "Laravel", "Chart.js"], "github.com/ali-yaqoup/thp-hiring-platform-web", VIOLET),
     ("stockflow.png", cover("dash", (14, 165, 233)), "SaaS", "StockFlow",
      "Arabic-first inventory, POS, expenses, and reports.", ["React", "Firebase", "Express"], "github.com/ali-yaqoup/landing-page", (14, 165, 233)),
-    ("graduation.png", cover("book", (245, 158, 11)), "Product", "Graduate Book",
-     "Shareable digital graduation book with page-turn motion.", ["Next.js", "Three.js", "GSAP"], "github.com/ali-yaqoup/Graduation-Book", (245, 158, 11)),
+    ("twist.png", shot("twist.png"), "E-commerce · Live", "TWIST",
+     "Arabic RTL storefront for custom embroidery and print.", ["Next.js", "TypeScript", "Supabase"], "twist-store-hafe.vercel.app", (234, 179, 8)),
 ]
 for c_ in cards:
     card(*c_)

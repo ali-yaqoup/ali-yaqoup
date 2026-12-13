@@ -31,8 +31,8 @@ Software Engineering student at **An-Najah National University** who ships real 
 <p align="center"><a href="https://fatekitwebsite.vercel.app"><b>Live site →</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://ali-yaqoup.github.io/Ali-Portfolio/"><img src="assets/v2/portfolio.png" alt="" width="100%" /></a>
-<p align="center"><a href="https://ali-yaqoup.github.io/Ali-Portfolio/"><b>Live site →</b></a></p>
+<a href="https://twist-store-hafe.vercel.app/"><img src="assets/v2/twist.png" alt="" width="100%" /></a>
+<p align="center"><a href="https://twist-store-hafe.vercel.app/"><b>Live site →</b></a></p>
 </td>
 </tr>
 <tr>
@@ -51,8 +51,8 @@ Software Engineering student at **An-Najah National University** who ships real 
 <p align="center"><a href="https://github.com/ali-yaqoup/landing-page"><b>Code →</b></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ali-yaqoup/Graduation-Book"><img src="assets/v2/graduation.png" alt="" width="100%" /></a>
-<p align="center"><a href="https://github.com/ali-yaqoup/Graduation-Book"><b>Code →</b></a></p>
+<a href="https://ali-yaqoup.github.io/Ali-Portfolio/"><img src="assets/v2/portfolio.png" alt="" width="100%" /></a>
+<p align="center"><a href="https://ali-yaqoup.github.io/Ali-Portfolio/"><b>Live site →</b></a></p>
 </td>
 </tr>
 </table>
@@ -90,7 +90,7 @@ Software Engineering student at **An-Najah National University** who ships real 
 | [Skyline Auth](https://github.com/ali-yaqoup/skyline-auth-module) | Login, register, and password reset for a flight app | Java · JavaFX · Hibernate |
 | [Data Structures](https://github.com/ali-yaqoup/data-structures-cpp) | Templated containers, polynomials, and postfix evaluation | C++ |
 
-<sub>Client and private work, not public on GitHub: <b>TWIST</b> (Arabic RTL storefront), <b>Taste Menu</b> (bilingual restaurant menu), and <b>King Pizza</b> (RTL digital menu).</sub>
+<sub>Client and private work, not public on GitHub: <b>Taste Menu</b> (bilingual restaurant menu) and <b>King Pizza</b> (RTL digital menu).</sub>
 
 <br/>
 
